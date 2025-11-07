@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JiangShan.sg - Cultivating Landscapes of Legacy</title>
+    <meta name="description" content="JiangShan Landscape Studio creates beautiful interior landscapes that bring the harmony of nature into homes and offices. Specializing in feng shui design and sustainable landscaping solutions in Singapore.">
+    <meta name="keywords" content="landscape design, interior landscaping, feng shui, Singapore, ginger mountain, 姜山, sustainable design, corporate greening, residential gardens">
+    <meta name="author" content="JiangShan.sg">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="assets/images/JiangShan New Logo trans.png" alt="JiangShan Logo - 姜山标志" data-key="logo_alt">
+                <span class="logo-text">jiangshan.sg</span>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" data-key="nav_home"></a></li>
+                    <li><a href="about.html" data-key="nav_about"></a></li>
+                    <li><a href="services.html" data-key="nav_services"></a></li>
+                    <li><a href="portfolio.html" data-key="nav_portfolio"></a></li>
+                    <li><a href="contact.html" data-key="nav_contact"></a></li>
+                </ul>
+            </nav>
+            <div class="language-switcher" id="languageSwitcher">
+                <span class="lang-option active" data-lang="en">EN</span> | 
+                <span class="lang-option" data-lang="zh">中文</span> | 
+                <span class="lang-option" data-lang="id">ID</span>
+            </div>
+            <div class="menu-toggle" id="menuToggle">
+                <i data-feather="menu"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="background: url('assets/images/Jiangshan(1.1).png') no-repeat center center/cover;">
+        <div class="hero-content">
+            <h1 class="hero-title" data-key="hero_title"></h1>
+            <p class="hero-subtitle" data-key="hero_subtitle"></p>
+            <a href="portfolio.html" class="btn btn-primary" data-key="hero_button"></a>
+        </div>
+    </section>
+
+    <!-- Philosophy Highlights -->
+    <section class="philosophy">
+        <div class="container">
+            <div class="philosophy-grid">
+                <div class="philosophy-item" data-aos="fade-up">
+                    <i data-feather="sun" class="philosophy-icon"></i>
+                    <h3 data-key="philosophy_nature"></h3>
+                </div>
+                <div class="philosophy-item" data-aos="fade-up" data-aos-delay="100">
+                    <i data-feather="layers" class="philosophy-icon"></i>
+                    <h3 data-key="philosophy_legacy"></h3>
+                </div>
+                <div class="philosophy-item" data-aos="fade-up" data-aos-delay="200">
+                    <i data-feather="compass" class="philosophy-icon"></i>
+                    <h3 data-key="philosophy_balance"></h3>
+                </div>
+                <div class="philosophy-item" data-aos="fade-up" data-aos-delay="300">
+                    <i data-feather="edit-3" class="philosophy-icon"></i>
+                    <h3 data-key="philosophy_design"></h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Product -->
+    <section class="featured-product">
+        <div class="container">
+            <div class="product-content">
+                <div class="product-image">
+                    <img src="assets/images/Jiangshan(1.1).png" alt="姜山 - Ginger Mountain 姜山微型景观" data-key="product_image_alt" loading="lazy">
+                </div>
+                <div class="product-text">
+                    <h2 data-key="product_title"></h2>
+                    <p data-key="product_description"></p>
+                    <a href="about.html#ginger-mountain" class="btn btn-secondary" data-key="product_button"></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="testimonial">
+        <div class="container">
+            <blockquote data-key="testimonial_quote"></blockquote>
+            <cite data-key="testimonial_author"></cite>
+            <div class="testimonial-button">
+                <a href="about.html" class="btn btn-primary" data-key="learn_more"></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Zoom Modal -->
+    <div id="imageZoomModal" class="zoom-modal">
+        <span class="zoom-close" id="zoomClose">&times;</span>
+        <img class="zoom-modal-content" id="zoomedImage">
+        <div id="zoomCaption"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-key="footer_quick_links"></h3>
+                    <ul>
+                        <li><a href="index.html" data-key="nav_home"></a></li>
+                        <li><a href="about.html" data-key="nav_about"></a></li>
+                        <li><a href="services.html" data-key="nav_services"></a></li>
+                        <li><a href="portfolio.html" data-key="nav_portfolio"></a></li>
+                        <li><a href="contact.html" data-key="nav_contact"></a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 data-key="footer_services"></h3>
+                    <ul>
+                        <li><a href="services.html#interior-design" data-key="service1_title"></a></li>
+                        <li><a href="services.html#corporate-greening" data-key="service2_title"></a></li>
+                        <li><a href="services.html#gifting-series" data-key="service3_title"></a></li>
+                        <li><a href="services.html#feng-shui" data-key="service4_title"></a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 data-key="footer_contact_info"></h3>
+                    <ul class="contact-info-list">
+                        <li><i data-feather="map-pin"></i> <span data-key="info_address_value"></span></li>
+                        <li><i data-feather="mail"></i> <a href="mailto:info@jiangshan.sg" data-key="info_email_value"></a></li>
+                        <li><i data-feather="phone"></i> <a href="https://wa.me/6512345678" target="_blank" data-key="info_whatsapp_value"></a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 data-key="footer_follow_us"></h3>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Instagram"><i data-feather="instagram"></i></a>
+                        <a href="#" aria-label="TikTok"><i data-feather="film"></i></a>
+                        <a href="#" aria-label="Facebook"><i data-feather="facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 JiangShan.sg by Alfanugerah Pte Ltd. <span data-key="footer_rights"></span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="assets/js/language.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        AOS.init();
+        feather.replace();
+        
+        // Image zoom functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const productImage = document.querySelector('.product-image img');
+            const zoomModal = document.getElementById('imageZoomModal');
+            const zoomedImage = document.getElementById('zoomedImage');
+            const zoomCaption = document.getElementById('zoomCaption');
+            const zoomClose = document.getElementById('zoomClose');
+            
+            if (productImage) {
+                productImage.addEventListener('click', function() {
+                    zoomModal.style.display = 'block';
+                    zoomedImage.src = this.src;
+                    zoomCaption.innerHTML = this.alt;
+                });
+            }
+            
+            zoomClose.addEventListener('click', function() {
+                zoomModal.style.display = 'none';
+            });
+            
+            // Close modal when clicking outside the image
+            zoomModal.addEventListener('click', function(event) {
+                if (event.target === zoomModal) {
+                    zoomModal.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
